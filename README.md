@@ -1,16 +1,28 @@
-<h1 align="center">Hi there 🤙🏽, I'm Miguel Suarez</h1>
-<h3 align="center">A passionate frontend developer from Colombia</h3>
+### Hi, I'm Miguel Suárez 👋
 
-- 💬 Ask me about **HTML, CSS, JS**
+Full stack engineer in Bogotá, Colombia. I build AI integrations and full stack products with TypeScript, Node.js, Python and AWS.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/miguel-suarez-1805/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/miguel-suarez-1805/" height="30" width="40" /></a>
-</p>
+I'm an Integration Engineer at [Jelou AI](https://jelou.ai), building WhatsApp AI agents for banking, finance and e-commerce clients. A WhatsApp Flow I built raised one client's loan simulation rate by 125%.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+Open to remote roles in AI integration, forward deployed and full stack engineering.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=miguelsuarez-hub&show_icons=true&locale=en&layout=compact" alt="miguelsuarez-hub" /></p>
+### Things I've built
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=miguelsuarez-hub&show_icons=true&locale=en" alt="miguelsuarez-hub" /></p>
+| Project | What it does | Stack |
+|---|---|---|
+| [life-sos](https://life-sos.co) | Life management app: finances, habits, journal and a weekly review. Includes a remote MCP server so users can connect their data to Claude, behind its own OAuth 2.1 server (PKCE, rotating refresh tokens). | Next.js 16, React 19, TypeScript, Prisma, Neon Postgres, Auth.js, Vitest, GitHub Actions |
+| [MasMotors](https://www.masmotors.co) | Customer and fleet portal for an auto repair shop: accounts, vehicle maintenance history, parts inventory and automated email reminders. | Next.js 16, Prisma, Neon Postgres, Auth.js, Resend, Vercel Cron, Vitest |
+| reels-shorts | Automated short-video pipeline: OpenAI TTS voices, Whisper word captions, Remotion rendering, QA checks and scheduled publishing on GitHub Actions. | TypeScript, Remotion, OpenAI API, Cloudflare R2, GitHub Actions |
+| [CuerPower](https://cuerpower.vercel.app) | Weight and body-fat tracker with group challenges and peer-reviewed activities. The web app and a React Native app share one business layer. | Next.js, React Native, Prisma, Postgres, Sentry |
+| [Jelou technical test](https://github.com/MiguelSuarez-hub/jelou-prueba-tecnica) | B2B orders system: two Express APIs, an AWS Lambda orchestrator and MySQL, all in Docker with OpenAPI docs. | Node.js, Express, AWS Lambda, Serverless Framework, MySQL, Docker |
+| [miguelsuarez.dev](https://www.miguelsuarez.dev) | Bilingual portfolio with a RAG assistant in progress (OpenAI embeddings + Claude). | Next.js 16, next-intl, Tailwind, Anthropic SDK |
+
+### Tech I use
+
+TypeScript · JavaScript · Python · React · Next.js · React Native · Node.js · NestJS · Express · Django · FastAPI · PostgreSQL · Prisma · AWS (Lambda, ECS/Fargate, Amplify) · Vercel · GitHub Actions · OpenAI and Anthropic APIs · MCP
+
+AWS Certified Cloud Practitioner
+
+### Find me
+
+[miguelsuarez.dev](https://www.miguelsuarez.dev) · [LinkedIn](https://www.linkedin.com/in/miguel-suarez-1805/)
